@@ -1,0 +1,35 @@
+---
+title: "Measure for Measure"
+subtitle: "Music through mathematics and physics"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Measure for Measure
+### Music through mathematics and physics
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Measure for Measure](https://measure4measure.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+A publication at the crossroads of music, mathematics, and physics, revealing how rhythm, harmony, and acoustics are shaped by scientific and mathematical ideas.
+
+## What you will find
+
+- Rhythm & meter
+- Harmony & tuning
+- Acoustics
+- Music theory
+- Math & physics of sound

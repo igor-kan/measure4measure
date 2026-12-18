@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Music through mathematics and physics"
+description: "A publication at the crossroads of music, mathematics, and physics, revealing how rhythm, harmony, and acoustics are shaped by scientific and mathematical ideas."
+author: "Igor Kan"
+date: "2025-08-07"
+categories: ["Measure for Measure"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Measure for Measure** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://measure4measure.substack.com).
+:::
+
+## About Measure for Measure
+
+A publication at the crossroads of music, mathematics, and physics, revealing how rhythm, harmony, and acoustics are shaped by scientific and mathematical ideas.
+
+## Planned themes
+
+- Rhythm & meter
+- Harmony & tuning
+- Acoustics
+- Music theory
+- Math & physics of sound
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-07
